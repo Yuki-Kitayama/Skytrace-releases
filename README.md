@@ -6,11 +6,11 @@ update manifest that running copies of Skytrace poll, plus the archives it links
 The program updates itself: open 检查更新 in the top bar and click 立即更新, so nothing
 here has to be downloaded by hand. This repository is the fallback.
 
-## 0.1.1
+## 0.2.2
 
-- Published: 2026-11-20T08:49:50Z
-- Archive: [Skytrace-0.1.1-win64.zip](https://github.com/Yuki-Kitayama/Skytrace-releases/raw/main/files/Skytrace-0.1.1-win64.zip)
-- Checksum: `aeaf7a56711397c7e0270d6e5652dd55ab27c8916aec2007700fa21a17d4d926`
+- Published: 2026-12-09T12:34:55Z
+- Archive: [Skytrace-0.2.2-win64.zip](https://github.com/Yuki-Kitayama/Skytrace-releases/raw/main/files/Skytrace-0.2.2-win64.zip)
+- Checksum: `83edca3176e4bbeec478b9ad6a87924e2d4ed603dac9934d005261733d4351b4`
 
 - `version.json` is fetched once a day, or on demand from the 检查更新 button.
 - `files/` holds the zips. Unpack the whole folder over an existing installation:

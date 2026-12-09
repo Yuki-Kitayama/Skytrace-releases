@@ -1,15 +1,15 @@
 {
     "schema":  1,
-    "version":  "0.1.1",
-    "protocol":  6,
-    "published":  "2026-11-20T08:49:50Z",
+    "version":  "0.2.2",
+    "protocol":  7,
+    "published":  "2026-12-09T12:34:55Z",
     "notes_url":  "https://github.com/Yuki-Kitayama/Skytrace-releases",
     "assets":  [
                    {
-                       "url":  "https://raw.githubusercontent.com/Yuki-Kitayama/Skytrace-releases/main/files/Skytrace-0.1.1-win64.zip",
+                       "url":  "https://raw.githubusercontent.com/Yuki-Kitayama/Skytrace-releases/main/files/Skytrace-0.2.2-win64.zip",
                        "id":  "win64",
-                       "bytes":  57579631,
-                       "sha256":  "aeaf7a56711397c7e0270d6e5652dd55ab27c8916aec2007700fa21a17d4d926"
+                       "bytes":  66151317,
+                       "sha256":  "83edca3176e4bbeec478b9ad6a87924e2d4ed603dac9934d005261733d4351b4"
                    }
                ]
 }
